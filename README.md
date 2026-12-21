@@ -282,7 +282,6 @@ http://localhost:8001
 
 # Screenshots
 
-Add screenshots here:
 
 - Tender Upload Page
   <img width="1919" height="909" alt="image" src="https://github.com/user-attachments/assets/8cc375ac-6c19-4829-bd7e-385e28c57d23" />
